@@ -1,0 +1,32 @@
+{
+  "title": "Bell-Edge Extraction from the Seven-Terminal Cut Function W13(t) for t \u2265 8, with Optimality and Dual Nonvanishing at t = 8",
+  "upload_type": "software",
+  "description": "<p>Machine-checked Lean 4.37.1 formalization of Bell-Edge Extraction from the Seven-Terminal Cut Function W13(t) for t \u2265 8, with Optimality and Dual Nonvanishing at t = 8 (proved theorems: Matboy.W13Cert, Matboy.W13_final). The residual network realization requires substantive mathematical work, and the sharp extraction bound and dual nonvanishing are genuine consequences of the graph-cut definitions. Verified with zero sorry, zero native_decide, Paradox/Mutation Gate, Clean-Room Sol audit, and 3-kernel lake comparator (Lean v4.37.1, NanoDa, con-ron).</p>",
+  "creators": [
+    {
+      "name": "Voskresenskii, Aleksei",
+      "affiliation": "Independent Researcher",
+      "orcid": "0009-0001-8385-9704"
+    }
+  ],
+  "license": "Apache-2.0",
+  "keywords": [
+    "Lean 4",
+    "Mathlib4",
+    "formal verification",
+    "math.CO",
+    "quant-ph"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.25601139",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "https://github.com/patators-commits/six-party-holographic-cut-bell-extraction",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}
